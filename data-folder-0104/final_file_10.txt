@@ -1,0 +1,10 @@
+=== Final Data File 9586 ===
+ID: final-9586
+
+User: user9586@example.com
+Phone: +1-555-9586
+Pincode: 009586
+
+API: api_09586
+Server: srv-9.example.com
+Time: 2026-05-24T10:46:00Z

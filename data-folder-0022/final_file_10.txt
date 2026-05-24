@@ -1,0 +1,10 @@
+=== Final Data File 9781 ===
+ID: final-9781
+
+User: user9781@example.com
+Phone: +1-555-9781
+Pincode: 009781
+
+API: api_09781
+Server: srv-9.example.com
+Time: 2026-05-24T13:01:00Z

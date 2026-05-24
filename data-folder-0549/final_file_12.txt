@@ -1,0 +1,10 @@
+=== Final Data File 9993 ===
+ID: final-9993
+
+User: user9993@example.com
+Phone: +1-555-9993
+Pincode: 009993
+
+API: api_09993
+Server: srv-9.example.com
+Time: 2026-05-24T09:33:00Z

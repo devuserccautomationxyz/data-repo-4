@@ -1,0 +1,10 @@
+=== Final Data File 9962 ===
+ID: final-9962
+
+User: user9962@example.com
+Phone: +1-555-9962
+Pincode: 009962
+
+API: api_09962
+Server: srv-9.example.com
+Time: 2026-05-24T02:02:00Z
